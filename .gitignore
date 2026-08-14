@@ -1,0 +1,13 @@
+
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.streamlit/
+*.log
+ai_medical_imaging.py
+ai_medical_imaging_version2.py
+main.py

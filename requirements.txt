@@ -1,0 +1,29 @@
+# Core Frameworks & Agents
+agno
+streamlit
+python-dotenv
+
+# Data Science & Numerical Processing
+numpy
+pillow
+
+# Medical Imaging (DICOM)
+pydicom
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
+gdcm
+
+# AI & Model Interfacing
+openai  # (با توجه به استفاده از OpenAILike و مدل‌های OpenAI)
+
+# Web & Document Processing
+markdown
+xhtml2pdf
+
+# Search Tools
+duckduckgo-search
+ddgs
+# System & Utilities (معمولاً با پایتون نصب هستند اما برای اطمینان)
+pathlib
+typing
